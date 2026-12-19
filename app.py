@@ -12,7 +12,7 @@ my_model=st.selectbox("Model",["qwen/qwen3.8-27b", "openai/gpt-oss-20b", "openai
 nq=st.slider("Number of Question", 1, 10, 1)
 key=st.secrets['GROQ_API_KEY']
 key=st.secrets['GROQ_API_KEY']
-promt="Give 5 Frequently asked Interview Question with Answer for the job role " + role + " with " + difficulty + "difficulty level"
+promt="Give +nq+ Frequently asked Interview Question with Answer for the job role " + role + " with " + difficulty + "difficulty level"
 client=Groq(api_key=key)
 if st.button("Generate"):
   response=client.chat.completions.create(
