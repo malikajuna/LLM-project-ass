@@ -13,7 +13,7 @@ key=st.secrets['GROQ_API_KEY']
 promt="Give 5 Frequently asked Interview Question with Answer for the job role " + role + " with " + difficulty + "difficulty level"
 client=Groq(api_key=key)
 if st.button("Generate"):
-  response=client.chat.completion.create(
+response=client.chat.completion.create(
 model=mymodel,
 messages=[
 {
@@ -27,3 +27,4 @@ messages=[
 temperature=0.3
 )
   st.write(response.choices[0].message.content)
+st.caption("Powered by GitHub and Streamlit")
