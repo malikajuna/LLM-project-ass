@@ -4,6 +4,22 @@ from groq import Groq
 st.set_page_config(page_title="myapp_llm", layout="centered")
 st.title("AI Interview Assistant")
 st.caption("Launched by Sukanya B")
+st.sidebar.title("Menu")
+
+page = st.sidebar.radio(
+    "Choose Page",
+    ["🏠 Page Info", "👤 Profile"]
+)
+
+if page == "🏠 Page Info":
+    st.title("Page Info")
+    st.write("AI Interview Assistant")
+    st.write("This application generates interview questions and answers using AI.")
+
+elif page == "👤 Profile":
+    st.title("Student Profile")
+    st.write("Name: Ranjitha P")
+    st.write("Project: AI Interview Assistant")
 st.caption("This application generates generates Question and answer for interview")
 role=st.selectbox("Job role", ["Python Developer", "ML Developer", "Data Analyst", "Software Engineer", "DevOps Engineer", "Network Engineer" ])
 difficulty=st.selectbox("Difficulty",["Beginer","Advanced","Intermediate"])
