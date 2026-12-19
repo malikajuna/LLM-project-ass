@@ -14,7 +14,7 @@ promt="Give 5 Frequently asked Interview Question with Answer for the job role "
 client=Groq(api_key=key)
 if st.button("Generate"):
 response=client.chat.completion.create(
-model=mymodel,
+model=model,
 messages=[
 {
 "role":"system",
