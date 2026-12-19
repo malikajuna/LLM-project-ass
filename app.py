@@ -14,17 +14,17 @@ promt="Give 5 Frequently asked Interview Question with Answer for the job role "
 client=Groq(api_key=key)
 if st.button("Generate"):
   response=client.chat.completion.create(
-  my_model=model,
-  messages=[
-  {
-  "role":"system",
-  "content":"you are an expert and experienced Technical Interview"
-  },
-  {
-  "role":"user",
-  "content":prompt
-  }],
-  temperature=0.3
+    my_model=model,
+    messages=[
+    {
+    "role":"system",
+    "content":"you are an expert and experienced Technical Interview"
+    },
+    {
+    "role":"user",
+    "content":prompt
+    }],
+    temperature=0.3
   )
   
 
